@@ -71,5 +71,5 @@ Durante el desarrollo se utilizó un asistente de Inteligencia Artificial (Gemin
 
 ## 👤 Autor
 
-* **[Tu Nombre y Apellido]** - [Perfil de GitHub](https://github.com[tu-usuario])
+* **Franco Fernández** - [Perfil de GitHub](https://github.com/Franco7152001)
 *

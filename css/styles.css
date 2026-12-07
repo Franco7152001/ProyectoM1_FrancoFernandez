@@ -1,0 +1,175 @@
+:root {
+    --bg-principal: #f8fafc;
+    --bg-tarjeta: #ffffff;
+    --texto-principal: #0f172a;
+    --texto-secundario: #475569;
+    --acento: #2563eb;
+    --acento-hover: #1d4ed8;
+    --borde: #e2e8f0;
+    --sombra: 0 4px 6px -1px rgba(0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.5);
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--bg-principal);
+    color: var(--texto-principal);
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+header {
+    text-align: center;
+    padding: 2.5rem 1rem 1.5rem;
+}
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.4rem;
+}
+header p {
+    color: var(--texto-secundario);
+}
+main {
+    flex: 1;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 1.5rem 3rem;
+}
+.controles {
+    background-color: var(--bg-tarjeta);
+    padding: 1.25rem 1.5rem;
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+    border: 1px solid var(--borde);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+.controles label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+.controles select {
+    padding: 0.5rem 0.75rem;
+    border-radius: 8px;
+    border: 1px solid var(--borde);
+    background-color: var(--bg-principal);
+    font-size: 0.95rem;
+    color: var(--texto-principal);
+    cursor: pointer;
+}
+#btn-generar {
+    background-color: var(--acento);
+    color: #ffffff;
+    border: none;
+    padding: 0.65rem 1.4rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+
+}
+#btn-generar:hover {
+    background-color: var(--acento-hover)
+}
+#btn-generar:active {
+    transform: scale(0.98);
+}
+select:focus-visible,
+button:focus-visible,
+.tarjeta-color:focus-visible {
+    outline: 3px solid var(--acento);
+    outline-offset: 3px;
+}
+.paleta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+.tarjeta-color {
+    background-color: var(--bg-tarjeta);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--sombra);
+    border: 1px solid var(--borde);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    display: flex;
+    flex-direction: column;
+}
+.tarjeta-color:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+.muestra-color {
+    height: 160px;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.info-color {
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.codigo-color {
+    font-family: monospace;
+    font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+.btn-bloquear {
+    background: transparent;
+    border: 1px solid var(--borde);
+    border-radius: 6px;
+    padding: 0.35rem 0.6rem;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s ease;
+}
+.btn-bloquear:hover {
+    background-color: var(--bg-principal);
+}
+.btn-bloquear.bloqueado {
+    background-color: #fef3c7;
+    border-color: #f59e0b;
+}
+.toast {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 0.75rem 1.25rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    box-shadow: var(--sombra);
+    opacity: 0;
+    transform: translateY(15px);
+    pointer-events: none;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.toast.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: var(--texto-secundario);
+    font-size: 0.9rem;
+    border-top: 1px solid var(--borde);
+}

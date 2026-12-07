@@ -4,10 +4,9 @@ Aplicación web interactiva desarrollada como **Proyecto Integrador del Módulo 
 
 ## 🚀 Demo en Vivo y Capturas
 
-* **Enlace a la aplicación (GitHub Pages):** [Ver Demo en Vivo](https://[tu-usuario].github.io/ProyectoM1_[TuNombre]/)
+* **Enlace a la aplicación (GitHub Pages):** [Ver Demo en Vivo](https://franco7152001.github.io/ProyectoM1_FrancoFernandez/)
 
 ### Capturas del flujo principal
-*(Asegúrate de guardar tus imágenes dentro de la carpeta `docs/capturas/` con estos nombres o actualiza las rutas)*
 
 ![Vista principal de la paleta generada](docs/capturas/vista-principal.png)
 ![Ejemplo de bloqueo de colores y cambio a formato HSL](docs/capturas/bloqueo-hsl.png)
@@ -26,8 +25,7 @@ Aplicación web interactiva desarrollada como **Proyecto Integrador del Módulo 
 ### Cómo ejecutar el proyecto localmente
 1. Clona este repositorio en tu computadora:
    ```bash
-   git clone https://github.com[tu-usuario]/ProyectoM1_[TuNombre].git
-   ```
+   git clone https://github.com/Franco7152001/ProyectoM1_FrancoFernandez.git
 2. Abre la carpeta del proyecto en **Visual Studio Code**.
 3. Abre el archivo `index.html` usando la extensión **Live Server** (clic derecho > *Open with Live Server*) o ábrelo directamente en tu navegador web.
 

@@ -46,9 +46,17 @@ Durante el desarrollo se utilizó un asistente de Inteligencia Artificial (Gemin
 
 * **Prompts utilizados:**
   * *"Cómo debería hacer este proyecto paso a paso siguiendo las pautas establecidas en Visual Studio Code"*
-  * *"Cómo estructurar el código HTML sin usar tantas etiquetas div"*
-  * *"Cómo implementar la conversión matemática de HSL a HEX, el bloqueo con candados y el guardado en localStorage en JavaScript"*
-* **Integración y validación:** Se revisaron las sugerencias generadas, adaptando los nombres de clases e identificadores en español, verificando las rutas relativas de archivos y probando cada funcionalidad en el navegador mediante Live Server y la consola de desarrollador.
+ 
+ **Evidencia:**
+ * ![Evidencia de uso de IA 1](docs/capturas/evidencia-ia-1.png.jpeg)
+ * ![Evidencia de uso de IA 2](docs/capturas/evidencia-ia-2.png.jpeg)
+ * ![Evidencia de uso de IA 3](docs/capturas/evidencia-ia-3.png.jpeg)
+ * ![Evidencia de uso de IA 4](docs/capturas/evidencia-ia-4.png.jpeg)
+ * ![Evidencia de uso de IA 5](docs/capturas/evidencia-ia-5.png.jpeg)
+ * ![Evidencia de uso de IA 6](docs/capturas/evidencia-ia-6.png.jpeg)
+ * ![Evidencia de uso de IA 7](docs/capturas/evidencia-ia-7.png.jpeg)
+ * ![Evidencia de uso de IA 8](docs/capturas/evidencia-ia-8.png.jpeg)
+ * ![Evidencia de uso de IA 9](docs/capturas/evidencia-ia-9.png.jpeg)
 
 ---
 

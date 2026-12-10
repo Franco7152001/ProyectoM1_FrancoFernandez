@@ -173,3 +173,58 @@ footer {
     font-size: 0.9rem;
     border-top: 1px solid var(--borde);
 }
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: var(--texto-secundario);
+    font-size: 0.9rem;
+    border-top: 1px solid var(--borde);
+}
+footer a {
+    color: var(--acento);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+footer a:hover {
+    color: var(--acento-hover);
+    text-decoration: underline;
+}
+@media (max-width: 600px) {
+    header {
+        padding: 1.5rem 1rem 2.2rem;
+    }
+    header h1 {
+        font-size: 1.5rem;
+    }
+    main {
+        margin-top: -1.25rem;
+        padding: 0 1rem 2rem;
+    }
+    .controles {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+        padding: 1rem;
+    }
+    .controles label {
+        justify-content: space-between;
+    }
+    .controles select,
+    #btn-generar {
+        width: 100%;
+    }
+    .paleta-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    .muestra-color {
+        height: 110px;
+    }
+    .toast {
+        left: 1rem;
+        right: 1rem;
+        bottom: 1rem;
+        text-align: center;
+    }
+}
